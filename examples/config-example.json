@@ -1,0 +1,14 @@
+{
+  "daily_time": "",
+  "timezone": "local",
+  "area": {
+    "mode": "expanded",
+    "city": "",
+    "county": "",
+    "zip": "",
+    "designation": ["offender", "predator"]
+  },
+  "sanity_floor": 1,
+  "report_status_changes": false,
+  "fetch": {"mode": "manual", "email": "", "county": ""}
+}

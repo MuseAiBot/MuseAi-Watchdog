@@ -1,0 +1,16 @@
+[
+  {
+    "fdle_id": "DEMO-001",
+    "name": "Example, Baseline",
+    "designation": "offender",
+    "city": "Example City",
+    "zip": "00000"
+  },
+  {
+    "fdle_id": "DEMO-002",
+    "name": "Example, New",
+    "designation": "predator",
+    "city": "Example City",
+    "zip": "00000"
+  }
+]
