@@ -1,3 +1,15 @@
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=MuseAi-Watchdog&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="MuseAi-Watchdog banner" />
+# MuseAi-Watchdog
+> FED FDLE Ft MuseAi — a plain-language daily checker that reports only genuinely new identifiers from an FDLE export.
+![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
+![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
+![FedPromptly](https://img.shields.io/badge/FedPromptly-fedpromptly.com-ff7a59?style=flat-square)
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+</div>
+
+---
+
 # FED FDLE Ft MuseAi
 
 A plain-language daily checker that compares one chosen area’s FDLE export with yesterday’s saved list and reports only genuinely new identifiers.
