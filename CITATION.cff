@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use MuseAi-Watchdog, please cite it as below."
+type: software
+title: MuseAi-Watchdog
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "FED FDLE Ft MuseAi — a plain-language daily checker that reports only genuinely new identifiers from an FDLE export."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+repository-code: "https://github.com/MuseAiBot/MuseAi-Watchdog"
+url: "https://museaibot.github.io/MuseAi-Watchdog/"
+license: MIT
+keywords:
+  - museai
+  - museaibot
