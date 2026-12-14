@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=MuseAi-Watchdog&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="MuseAi-Watchdog banner" />
+
 # MuseAi-Watchdog
 ![Watchdog hero banner](assets/hero.svg)
 > FED FDLE Ft MuseAi — a plain-language daily checker that reports only genuinely new identifiers from an FDLE export.
