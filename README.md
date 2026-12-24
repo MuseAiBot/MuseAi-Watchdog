@@ -1,7 +1,7 @@
 <div align="center">
 
 # MuseAi-Watchdog
-![Watchdog hero banner](assets/hero.svg)
+
 > FED FDLE Ft MuseAi — a plain-language daily checker that reports only genuinely new identifiers from an FDLE export.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
